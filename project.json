@@ -1,0 +1,26 @@
+{
+  "repo": "hengliyuan-sugar-replacement-calculator",
+  "title": "Hengliyuan Sugar Replacement Calculator",
+  "short": "Sucrose reduction & carrier balance",
+  "slug": "sugar-reduction-replacement-calculator",
+  "component": "sugar-replacement",
+  "version": "2.0.0",
+  "description": "Calculate theoretical high-potency sweetener replacement mass from a sucrose reduction target, co-blend bulking carriers to close mass/solids gaps, and review application checklists offline.",
+  "features": [
+    "Presets for Beverages, Baked Goods, Dairy/Yogurt, Confectionery, and Tabletop Sachets with application-specific formulation risk checklists.",
+    "Bulk Carrier Co-Blend Solver (Erythritol, Allulose, Polydextrose, Inulin, Resistant Dextrin) to inspect solids/mass restoration options.",
+    "Import blend specs from Blend Cost, export JSON/CSV records, hand off to US Nutrition Label, and print A4 company review PDF."
+  ],
+  "limit": "Linear theoretical sweetness equivalence only. Mouthfeel, Maillard browning, freezing-point depression, water activity, and regulatory claims require pilot bench trials.",
+  "topics": [
+    "sugar-reduction",
+    "sweeteners",
+    "food-formulation",
+    "monk-fruit",
+    "stevia",
+    "react",
+    "vite",
+    "pwa",
+    "open-source"
+  ]
+}

@@ -1,0 +1,16 @@
+.replacement-form fieldset{border:0;border-bottom:1px solid var(--oem-line);margin:0;padding:28px}
+.replacement-form legend{padding:24px 0 0;font-size:20px;font-weight:600;color:var(--oem-ink)}
+.replacement-field{margin:10px 0 20px;min-width:0}.replacement-field label{display:block;font-size:14px;font-weight:600;line-height:1.7;color:var(--oem-ink);margin-bottom:8px}
+.replacement-field input,.replacement-field select,.replacement-field textarea{display:block;min-height:46px;box-sizing:border-box;width:100%;padding:12px;border:1px solid #bdcebf;background:#fafcf9;border-radius:7px;color:var(--oem-ink);font:inherit;font-size:16px}
+.replacement-field p,.replacement-options-body>p,.replacement-reference{font-size:13px;line-height:1.8;color:var(--oem-muted);margin:8px 0}
+.replacement-field [aria-invalid=true]{border-color:#a42724}.replacement-inline-error{color:#a42724}
+.replacement-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.replacement-options{border-bottom:1px solid var(--oem-line);padding:0 28px}.replacement-options>summary{cursor:pointer;padding:24px 0;min-height:44px;box-sizing:border-box;color:var(--oem-ink);font-size:16px;font-weight:600;line-height:1.7}.replacement-options-body{padding-bottom:10px}
+.replacement-calculate{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;background:var(--oem-green);color:white;border:0;border-radius:8px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;padding:14px 18px;margin:28px;width:calc(100% - 56px)}
+.replacement-calculate:hover{background:#174a31}.replacement-result:focus-visible{outline:3px solid var(--oem-green);outline-offset:4px}.replacement-result>p{font-size:14px;line-height:1.8;color:var(--oem-muted)}
+.replacement-secondary{padding:20px 0;border-top:1px solid #d0dcd0}.replacement-secondary h3{font-size:16px;margin:0 0 10px}.replacement-secondary p{font-size:13px;line-height:1.8;color:var(--oem-muted)}.replacement-secondary strong{font-size:20px;font-weight:550;overflow-wrap:anywhere}
+.replacement-boundary{border-left:3px solid var(--oem-green);padding-left:14px}.replacement-errors{padding:24px;margin:20px;border:1px solid #a42724;border-radius:8px}.replacement-errors h2{font-size:18px}.replacement-errors button{background:none;border:0;text-align:left;text-decoration:underline;cursor:pointer;color:#a42724;min-height:44px;font:inherit;line-height:1.7}.replacement-errors ul{padding-left:20px}
+.replacement-links{display:flex;flex-wrap:wrap;gap:20px;padding:0 0 40px}.replacement-links a,.replacement-reference a{color:var(--oem-green)}.replacement-links a{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:14px}
+@media(max-width:600px){.replacement-pair{grid-template-columns:minmax(0,1fr);gap:0}.replacement-form fieldset{padding:20px}.replacement-options{padding:0 20px}.replacement-calculate{margin:20px;width:calc(100% - 40px)}}
+/* Keep this worksheet's table from creating a trailing blank sheet in Chromium. */
+@media print{body:has(.replacement-page) .company-tool-document{zoom:.95}}
