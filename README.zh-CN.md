@@ -14,6 +14,15 @@ Calculate theoretical high-potency sweetener replacement mass from a sucrose red
 | --- | --- |
 | ![输入界面](assets/screenshot-workspace.png) | ![结果界面](assets/screenshot-output.png) |
 
+## 28 秒实操演示视频
+
+<a href="https://heng-li-yuan.com/tools/sugar-reduction-replacement-calculator/?utm_source=github&utm_medium=readme_zh&utm_campaign=hly15_replacement_calculator"><img src="assets/hly15-walkthrough-cover.png" width="280" alt="恒利原减糖替换计算器 28 秒实操演示 — 50 g 罗汉果甜苷 V50 与 9.95 kg 质量缺口" /></a>
+
+- **官网计算器页直看（已上线）**：[50 g 罗汉果提取物替代 10 kg 蔗糖，缺少的 9.95 kg 固形物去哪了？](https://heng-li-yuan.com/tools/sugar-reduction-replacement-calculator/?utm_source=github&utm_medium=readme_zh&utm_campaign=hly15_replacement_calculator)
+- **720p MP4 视频直链**：[hly-wETRUh0FxnA-720p.mp4](https://heng-li-yuan.com/media/videos/hly-wETRUh0FxnA-720p.mp4)
+- **YouTube 官方频道（`@hengliyuanbiotech`，定于 2026-12-30 公开）**：[youtube.com/shorts/wETRUh0FxnA](https://youtube.com/shorts/wETRUh0FxnA)
+- **生产主体与资质**：桂林恒利原生物科技有限公司（`CQC HACCP · SC · US FDA FFR · RMI Halal · SGS Audited` · `25 kg` 桶装 · `300 kg` 定制 OEM 起订 · [按 SKU 申请研发样品与批次 HPLC COA](https://heng-li-yuan.com/en/free-sample/?utm_source=github&utm_medium=readme_zh&utm_campaign=hly15_replacement_calculator)）
+
 ## v2.0 升级亮点
 
 - Presets for Beverages, Baked Goods, Dairy/Yogurt, Confectionery, and Tabletop Sachets with application-specific formulation risk checklists.

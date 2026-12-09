@@ -14,6 +14,15 @@ Calculate theoretical high-potency sweetener replacement mass from a sucrose red
 | --- | --- |
 | ![Workspace view](assets/screenshot-workspace.png) | ![Output view](assets/screenshot-output.png) |
 
+## 28-Second Interactive Walkthrough Video
+
+<a href="https://heng-li-yuan.com/tools/sugar-reduction-replacement-calculator/?utm_source=github&utm_medium=readme&utm_campaign=hly15_replacement_calculator"><img src="assets/hly15-walkthrough-cover.png" width="280" alt="Hengliyuan Sugar Replacement Calculator 28s Walkthrough — 50 g Mogroside V50 vs 9.95 kg Mass Gap" /></a>
+
+- **Watch on Official Tool Page (available now)**: [50 g of Monk Fruit Extract Replaces 10 kg of Sugar — Where Did 9.95 kg Go?](https://heng-li-yuan.com/tools/sugar-reduction-replacement-calculator/?utm_source=github&utm_medium=readme&utm_campaign=hly15_replacement_calculator)
+- **Direct 720p MP4 Stream**: [hly-wETRUh0FxnA-720p.mp4](https://heng-li-yuan.com/media/videos/hly-wETRUh0FxnA-720p.mp4)
+- **Official YouTube Short (`@hengliyuanbiotech`, scheduled Dec 30, 2026)**: [youtube.com/shorts/wETRUh0FxnA](https://youtube.com/shorts/wETRUh0FxnA)
+- **Factory Supply & Qualifications**: `Guilin Hengliyuan Biotechnology Co., Ltd.` · `CQC HACCP · SC · US FDA FFR · RMI Halal · SGS Audited` · `25 kg drums` · `300 kg custom OEM blend MOQ` · [SKU-confirmed R&D samples & batch HPLC COA](https://heng-li-yuan.com/en/free-sample/?utm_source=github&utm_medium=readme&utm_campaign=hly15_replacement_calculator)
+
 ## What's New in v2.0
 
 - Presets for Beverages, Baked Goods, Dairy/Yogurt, Confectionery, and Tabletop Sachets with application-specific formulation risk checklists.
